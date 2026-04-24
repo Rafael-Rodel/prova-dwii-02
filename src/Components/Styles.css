@@ -1,0 +1,55 @@
+body {
+    display: flex;
+    justify-content: center;
+    
+    .card {
+        border: 1px solid black;
+        border-radius: 10px;
+        display: flex;
+        width: 600px;
+        justify-content: space-between;
+        font-size: large;
+        margin: 10px;
+
+        .separadorEsquerda {
+            display: flex;
+            align-items: center;
+
+            .icone {
+                height: 45px;
+                margin: 0 15px 0 15px;
+            }
+
+            .sucesso {
+                fill: green;
+            }
+
+            .nExecutado {
+                fill: gray;
+            }
+
+            .falha {
+                fill: red;
+            }
+
+            .titulo {
+                margin: 0;
+            }
+
+            .descricao {
+                margin: 20px;
+                color: gray;
+            }
+
+            .svgInfo {
+                height: 20px;
+                fill: gray;
+            }
+        }
+
+        .tempo {
+            margin-right: 15px;
+            color: gray;
+        }
+    }
+}

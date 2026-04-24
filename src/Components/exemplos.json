@@ -1,0 +1,25 @@
+[
+    {
+        "estado": "Sucesso",
+        "titulo": "Open telemetry",
+        "info": false,
+        "tempo": "20s"
+    },
+    {
+        "estado": "Não Executado",
+        "titulo": "Testes",
+        "info": true,
+        "tempo": "1s"
+    },
+    {
+        "estado": "Falha",
+        "titulo": "Build",
+        "info": false,
+        "tempo": "5min"
+    } , {
+        "estado": "Sucesso",
+        "titulo": "Teste 2.0",
+        "info": "true",
+        "tempo": "2min"
+    }
+]
